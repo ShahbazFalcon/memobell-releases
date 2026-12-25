@@ -9,7 +9,8 @@ Release distribution and monitor repository for **MemoBell**, a Flutter app that
 | Field | Value |
 | --- | --- |
 | **Version** | [`v1.0.0`](https://github.com/ShahbazFalcon/memobell-releases/releases/tag/v1.0.0) |
-| **APK Asset** | `MemoBell-release.apk` (55.1 MB / 53 MiB) |
+| **APK Asset** | [`MemoBell-release.apk`](https://github.com/ShahbazFalcon/memobell-releases/raw/v1.0.0/releases/v1.0.0/MemoBell-release.apk) (55.1 MB / 52.58 MiB) |
+| **Checksums** | [`SHA256SUMS.txt`](https://github.com/ShahbazFalcon/memobell-releases/blob/v1.0.0/releases/v1.0.0/SHA256SUMS.txt) |
 | **SHA-256** | `31e80fc12bd5f74b36d04b43dad81450e3a666e8ec1c5668d8111b5f051b7d08` |
 | **Signing** | Debug-signed release build (sideloadable for testing) |
 | **Android `compileSdk`** | `37` |
